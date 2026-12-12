@@ -39,7 +39,7 @@ class contactus:
 
         # New Window
         self.ecd=page.locator('(//i[@aria-hidden="true"])[3]')
-        self.ecd1=page.locator('//a[@href="https://www.tranktechnologies.com/website-development-company"]')
+        self.ecd1=page.locator('//a[text()="Website Development"]')
         self.aad=page.locator('(//i[@aria-hidden="true"])[4]')
         self.aad1=page.locator('//a[@href="https://www.tranktechnologies.com/android-app-development-company"]')
         self.aad2=page.locator('(//a[@href="https://www.tranktechnologies.com/app-development-company"])[2]')
@@ -69,7 +69,6 @@ class contactus:
                 new_tab = new_page_info.value
                 new_tab.wait_for_load_state("load")
                 new_tab.close()
-                new_tab.wait_for_load_state("load")
              self.aad.click()
              for a in self.aad_list:
                          with self.page.context.expect_page() as new_page_info:
