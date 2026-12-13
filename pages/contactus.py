@@ -3,7 +3,7 @@ class contactus:
         self.page=page
         self.cnt=page.locator('(//a[@href="https://www.tranktechnologies.com/contact-us"])[1]')
 
-# Fill the form
+# Fill form
         self.name= page.locator('(//input[@placeholder="Your Name"])[2]')   
         self.mail=page.locator('(//input[@placeholder="Your Mail"])[2]')
         self.otp=page.locator('(//input[@placeholder="Enter OTP"])[2]')
